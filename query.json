@@ -1,0 +1,23 @@
+{
+  "creator": "paytoncarter14",
+  "notificationAddresses": [
+    "payton@paytoncarter.com"
+  ],
+  "sendNotification": true,
+  "format": "SIMPLE_CSV",
+  "predicate": {
+    "type": "and",
+    "predicates": [
+      {
+        "type": "equals",
+        "key": "TAXON_KEY",
+        "value": "789"
+      },
+      {
+        "type": "equals",
+        "key": "STATE_PROVINCE",
+        "value": "Utah"
+      }
+    ]
+  }
+}

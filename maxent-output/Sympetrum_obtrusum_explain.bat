@@ -1,0 +1,1 @@
+java -mx512m -cp "/home/payton/Downloads/maxent/maxent.jar:maxent.jar" density.Explain -l /home/payton/pCloudDrive/classes/gis/final/maxent-output/Sympetrum_obtrusum.lambdas -c /home/payton/pCloudDrive/classes/gis/final/maxent-output/Sympetrum_obtrusum.asc /home/payton/pCloudDrive/classes/gis/final/wc2.1_2.5m_bio/clipped-utah-0_2-deg-buf
